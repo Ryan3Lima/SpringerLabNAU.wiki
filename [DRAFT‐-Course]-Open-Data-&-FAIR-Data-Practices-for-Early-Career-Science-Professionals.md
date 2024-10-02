@@ -44,7 +44,7 @@
 
 ## 1.3 Tools for Open Science
 
-### 1.3.1 **GitHub**:
+### 1.3.1 [**GitHub**](https://github.com/):
 > A web-based platform for version control using Git, enabling collaboration, sharing, and tracking of code changes in research projects.
 
 ### 1.3.2 **Markdown**:
@@ -53,28 +53,83 @@
 formatting elements to plaintext text documents. Created by John Gruber in
 2004, Markdown is now one of the world’s most popular markup languages.
 
-### 1.3.3 **Quarto**:
+### 1.3.3 [**Quarto**](https://quarto.org/):
 
 > Quarto is an open-source scientific and technical publishing system that allows you to create reproducible reports, books, websites, and presentations using R, Python, or Julia.
 
-### 1.3.4 **RStudio**:
+### 1.3.4 [**RStudio**](https://posit.co/download/rstudio-desktop/):
 
 > An integrated development environment (IDE) for R programming, RStudio supports advanced data analysis, visualization, and report generation.
 
-### 1.3.5 **JupyterLab**:
+### 1.3.5 [**JupyterLab**](https://jupyter.org/):
 
 > JupyterLab is an interactive web-based environment for Jupyter notebooks, code, and data. It supports programming in Python and integrates well with Quarto and Markdown for scientific documentation.
 
-### 1.3.6 **Hydroshare**:
+### 1.3.6 [**Hydroshare**](https://www.cuahsi.org/data-services/hydroshare):
 
 > An open-source online platform for the sharing and publication of hydrologic data and models.
 
+> HydroShare is a system operated by The Consortium of Universities for the Advancement of Hydrologic Science Inc. (CUAHSI) that enables users to share and publish data and models in a variety of flexible formats, and to make this information available in a citable, shareable and discoverable manner.  HydroShare includes a repository for data and models, and tools (web apps) that can act on content in HydroShare providing users with a gateway to high performance computing and computing in the cloud.
+
+> With HydroShare you can: share data and models with colleagues; manage access to shared content; share, access, visualize, and manipulate a broad set of hydrologic data types and models; publish data and models and obtain a citable digital object identifier (DOI); aggregate resources into collections; discover and access data and models published by others; use the web services application programming interface (API) to programmatically access resources; and use integrated web applications to visualize, analyze and run models with data in HydroShare.
+
 ## 1.4 Setting up a GitHub Repository
 
-* Create a GitHub Account and Repository
-* Take the Markdown Tutorial
-* Initialize the repository with a README file using Markdown
-* Create a GitHub Repo as a template with an appropriate project structure with folders for data, scripts, and documentation
+### 1.4.1 Create a GitHub Account and Repository
+
+#### 1.4.1.1 Visit the GitHub Website
+
+> Open your web browser and go to https://github.com/.
+
+#### 1.4.1.2 Sign Up for a GitHub Account
+
+> Click "Sign up":
+
+> On the GitHub homepage, click the "Sign up" button in the upper-right corner.
+
+> Enter Your Details:
+
+> _Username:_ Choose a unique username. This will be your public handle on GitHub.
+> _Email Address:_ Enter a valid email address.
+> _Password:_ Choose a strong password.
+> Click "Create account" after entering the details.
+
+#### 1.4.1.3 Verify Your Email 
+
+>  GitHub will send a verification email to the address you provided. Go to your email inbox, find the email from GitHub, and click the verification link.
+
+>  Solve the Puzzle:You may be asked to solve a simple puzzle to prove that you're not a robot. Complete the puzzle as instructed.
+
+#### 1.4.1.4 Choose a Plan
+
+**Select a Plan:**
+
+> GitHub offers both free and paid plans. The free plan is usually sufficient for most users.
+
+> Select the plan you prefer and click "Continue.
+
+#### 1.4.1.5 Complete the [introduction-to-github](https://github.com/skills/introduction-to-github) short course 
+
+> * **Who is this for:** New developers, new GitHub users, and students.
+> * **What you'll learn:** We'll introduce repositories, branches, commits, and pull requests.
+> * **What you'll build:** We'll make a short Markdown file you can use as your [profile README](https://docs.github.com/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/managing-your-profile-readme).
+> * **Prerequisites:** None. This course is a great introduction for your first day on GitHub.
+> * **How long:** This course takes less than one hour to complete.
+
+**In this course, you will:**
+
+> 1. Create a branch
+> 2. Commit a file
+> 3. Open a pull request
+> 4. Merge your pull request
+
+### 1.4.2 Take the Markdown Tutorial
+
+* [Markdown Tutorial](https://www.markdowntutorial.com/)
+
+### 1.4.3 Initialize a new template repository with a README file using Markdown
+
+### 1.4.4 Create a GitHub Repo as a template with an appropriate project structure with folders for data, scripts, and documentation
 
 ## 1.5 Resources
 
