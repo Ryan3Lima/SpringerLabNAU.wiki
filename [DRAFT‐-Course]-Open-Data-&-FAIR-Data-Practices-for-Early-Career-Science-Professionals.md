@@ -15,6 +15,8 @@
 
 ### 1.1.2 Overview of FAIR data principles: What do they mean and how do they apply to Research
 
+![https://book.the-turing-way.org/reproducible-research/rdm/rdm-fair.html](https://book.the-turing-way.org/_images/fair-principles.svg)
+
 * **Findable**: How to ensure your data can be discovered
 * **Accessible**: Making data available in a way that is easy to access
 * **Interoperable**: Using common standards and formats
@@ -26,11 +28,19 @@
 
 ### 1.2.1 **Findable**
 
+> The first step in (re)using data is to find it! Descriptive metadata (information about the data such as keywords) is essential.
+
 ### 1.2.2 **Accessible**
+
+> Once the user finds the data and software they need to know how to access it. Data could be openly available but it is also possible that authentication and authorization procedures are necessary.
 
 ### 1.2.3 **Interoperable**
 
+> Data needs to be integrated with other data and interoperate with applications or workflows.
+
 ### 1.2.4 **Reusable**
+
+> Data should be well-described so that they can be used, combined, and extended in different settings.
 
 ## 1.3 Tools for Open Science
 
@@ -105,6 +115,13 @@ formatting elements to plaintext text documents. Created by John Gruber in
 ## 2.4 Resources
 
 * [The Turing Way: Research Project Structure](https://the-turing-way.netlify.app/project-design/project-structure.html)
+
+* A FAIRy Tale [EBook-PDF](file:///C:/Users/rl587/Downloads/A%20FAIRy%20tale%20book%20digital.pdf)
+
+> A FAKE STORY IN A TRUSTWORTHY GUIDE
+TO THE FAIR PRINCIPLES FOR RESEARCH DATA.
+
+* What is FAIR software in 10 Minutes [Youtube](https://www.youtube.com/watch?v=ME8_NRGRhSs&list=PL1CvC6Ez54KDvJbbdLn5rPvf1kInifEh9&index=17)
 
 * [Markdown Tutorial](https://www.markdowntutorial.com/)
 
