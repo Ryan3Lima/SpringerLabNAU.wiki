@@ -10,8 +10,9 @@
  
 > * increased visibility
 > * collaboration
-> * reproducibility
+> * [reproducibility](https://book.the-turing-way.org/reproducible-research/overview)
 > * and potential impact on policy-making and public understanding.
+
 ---
 ### 1.1.2 Overview of FAIR data principles: What do they mean and how do they apply to Research
 
@@ -383,11 +384,40 @@ By following this workflow, you ensure that your research is transparent, reprod
 
 > The Turing Way is an open science, open collaboration, and community-driven project. We involve and support a diverse community of contributors to make data science accessible, comprehensible and effective for everyone. Our goal is to provide all the information that researchers, data scientists, software engineers, policymakers, and other practitioners in academia, industry, government and the public sector need to ensure that the projects they work on are easy to reproduce and reuse.
   
+# 6. Glossary
+
+**Reproducible**
+
+> 1) Authors provide all the necessary data and the computer codes to run the analysis again, re-creating the results. ([Claerbout & Karrenback](https://book.the-turing-way.org/afterword/bibliography#id46))
+
+> 2) (Different team, different experimental setup.) The measurement can be obtained with stated precision by a different team, a different measuring system, in a different location on multiple trials. For computational experiments, this means that an independent group can obtain the same result using artifacts which they develop completely independently. ([Association of Computing Machinery](https://book.the-turing-way.org/afterword/bibliography#id47))
+
+**Computational reproducibility**
+
+> When detailed information is provided about code, software, hardware and implementation details.([_The Turing Way_](https://book.the-turing-way.org/reproducible-research/overview/overview-definitions))
+
+**Empirical reproducibility**
+
+> When detailed information is provided about non-computational empirical scientific experiments and observations. In practice, this is enabled by making the data and details of how it was collected freely available. ([_The Turing Way_](https://book.the-turing-way.org/reproducible-research/overview/overview-definitions))
+
+**Statistical reproducibility**
+
+> When detailed information is provided, for example, about the choice of statistical tests, model parameters, and threshold values. This mostly relates to pre-registration of study design to prevent p-value hacking and other manipulations.([_The Turing Way_](https://book.the-turing-way.org/reproducible-research/overview/overview-definitions))
 
   
+**Replicable**
 
+> 1) A study that arrives at the same scientific findings as another study, collecting new data (possibly with different methods) and completing new analyses ([Claerbout & Karrenback](https://book.the-turing-way.org/afterword/bibliography#id46))
 
+> 2) ((Different team, same experimental setup.) The measurement can be obtained with stated precision by a different team using the same measurement procedure, the same measuring system, under the same operating conditions, in the same or a different location on multiple trials. For computational experiments, this means that an independent group can obtain the same result using the author’s artifacts. ([Association of Computing Machinery](https://book.the-turing-way.org/afterword/bibliography#id47))
 
+**Robust**
+
+> A result is robust when the same dataset is subjected to different analysis workflows to answer the same research question (for example one pipeline written in R and another written in Python) and a qualitatively similar or identical answer is produced. Robust results show that the work is not dependent on the specificities of the programming language chosen to perform the analysis.([_The Turing Way_](https://book.the-turing-way.org/reproducible-research/overview/overview-definitions))
+
+**Generalizable**
+
+> Combining replicable and robust findings allow us to form generalizable results. Note that running an analysis on a different software implementation and with a different dataset does not provide generalized results. There will be many more steps to know how well the work applies to all the different aspects of the research question. Generalization is an important step towards understanding that the result is not dependent on a particular dataset nor a particular version of the analysis pipeline. ([_The Turing Way_](https://book.the-turing-way.org/reproducible-research/overview/overview-definitions))
 
 
 
