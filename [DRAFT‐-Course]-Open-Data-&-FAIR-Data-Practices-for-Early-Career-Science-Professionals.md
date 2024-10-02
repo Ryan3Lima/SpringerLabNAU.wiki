@@ -15,7 +15,7 @@
 
 ### 1.1.2 Overview of FAIR data principles: What do they mean and how do they apply to Research
 
-![https://book.the-turing-way.org/reproducible-research/rdm/rdm-fair.html](https://book.the-turing-way.org/_images/fair-principles.svg)
+![Illustration from: _The Turing Way_](https://book.the-turing-way.org/_images/fair-principles.svg)
 
 * **Findable**: How to ensure your data can be discovered
 * **Accessible**: Making data available in a way that is easy to access
