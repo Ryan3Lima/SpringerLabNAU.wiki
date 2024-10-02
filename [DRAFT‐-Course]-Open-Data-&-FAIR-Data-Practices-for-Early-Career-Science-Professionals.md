@@ -1,5 +1,5 @@
 # Section 1: Introduction to Open Science and FAIR Data Principles
-
+---
 ## 1.1 Introduction
 
 ### 1.1.1 What is Open Science and Why is it important?
@@ -12,7 +12,7 @@
 > * collaboration
 > * reproducibility
 > * and potential impact on policy-making and public understanding.
-
+---
 ### 1.1.2 Overview of FAIR data principles: What do they mean and how do they apply to Research
 
 ![Illustration from: _The Turing Way_](https://book.the-turing-way.org/_images/fair-principles.svg)
@@ -21,9 +21,10 @@
 * **Accessible**: Making data available in a way that is easy to access
 * **Interoperable**: Using common standards and formats
 * **Reusable**: Clear documentation and licensing
-
+---
 ### 1.1.3 Benefits of Open and FAIR data: Increasing collaboration, reproducibility, and impact.
 
+---
 ## 1.2 Core Concepts of FAIR Data
 
 ### 1.2.1 **Findable**
@@ -42,6 +43,7 @@
 
 > Data should be well-described so that they can be used, combined, and extended in different settings.
 
+---
 ## 1.3 Tools for Open Science
 
 ### 1.3.1 [**GitHub**](https://github.com/):
@@ -130,7 +132,7 @@ formatting elements to plaintext text documents. Created by John Gruber in
 ### 1.4.3 Initialize a new template repository with a README file using Markdown
 
 ### 1.4.4 Create a GitHub Repo as a template with an appropriate project structure with folders for data, scripts, and documentation
-
+---
 ## 1.5 Resources
 
 1. [FAIR Principles Overview](https://www.go-fair.org/fair-principles/)
@@ -169,63 +171,63 @@ formatting elements to plaintext text documents. Created by John Gruber in
 
 ## 2.4 Resources
 
-* [The Turing Way: Research Project Structure](https://the-turing-way.netlify.app/project-design/project-structure.html)
+1. [The Turing Way: Research Project Structure](https://the-turing-way.netlify.app/project-design/project-structure.html)
 
-* A FAIRy Tale [EBook-PDF](file:///C:/Users/rl587/Downloads/A%20FAIRy%20tale%20book%20digital.pdf)
+2. A FAIRy Tale [EBook-PDF](file:///C:/Users/rl587/Downloads/A%20FAIRy%20tale%20book%20digital.pdf)
 
 > A FAKE STORY IN A TRUSTWORTHY GUIDE
 TO THE FAIR PRINCIPLES FOR RESEARCH DATA.
 
-* What is FAIR software in 10 Minutes [Youtube](https://www.youtube.com/watch?v=ME8_NRGRhSs&list=PL1CvC6Ez54KDvJbbdLn5rPvf1kInifEh9&index=17)
+3. What is FAIR software in 10 Minutes [Youtube](https://www.youtube.com/watch?v=ME8_NRGRhSs&list=PL1CvC6Ez54KDvJbbdLn5rPvf1kInifEh9&index=17)
 
-* [Markdown Tutorial](https://www.markdowntutorial.com/)
+4. [Markdown Tutorial](https://www.markdowntutorial.com/)
 
-* [Markdown Cheatsheet](https://www.markdownguide.org/cheat-sheet/) 
+5. [Markdown Cheatsheet](https://www.markdownguide.org/cheat-sheet/) 
 
-* [Ultimate Markdown Cheatsheet](https://github.com/lifeparticle/Markdown-Cheatsheet)
+6. [Ultimate Markdown Cheatsheet](https://github.com/lifeparticle/Markdown-Cheatsheet)
 
-* [Awesome Markdown](https://github.com/mundimark/awesome-markdown)
+7. [Awesome Markdown](https://github.com/mundimark/awesome-markdown)
 
-* [Quarto Documentation](https://quarto.org/docs/)
+8. [Quarto Documentation](https://quarto.org/docs/)
 
-* Documenting Things [Youtube](https://www.youtube.com/watch?v=OVM5Ok7W1NQ);[SlideShow](https://openscapes.github.io/documenting-things/#/title-slide)
+9. Documenting Things [Youtube](https://www.youtube.com/watch?v=OVM5Ok7W1NQ);[SlideShow](https://openscapes.github.io/documenting-things/#/title-slide)
 
-* How to Name Files [Youtube](https://youtu.be/ES1LTlnpLMk) [Github](https://github.com/jennybc/how-to-name-files#how-to-name-files)
+10. How to Name Files [Youtube](https://youtu.be/ES1LTlnpLMk) [Github](https://github.com/jennybc/how-to-name-files#how-to-name-files)
 
 # Section 3: Tools for Open Science
 
 ## 3.1 Overview of JupyterLab and RStudio for Open Science
 
-* Introduction to JupyterLab: Interactive computing for Python.
+### 3.1.1 Introduction to JupyterLab: Interactive computing for Python.
 
-* Introduction to RStudio: IDE for R programming.
+### 3.1.2 Introduction to RStudio: IDE for R programming.
 
-* Using Quarto to integrate R and Python workflows.
+### 3.1.3 Using Quarto to integrate R and Python workflows.
 
-
+---
 ## 3.2 Using JupyterLab for Open Science
 
-* Setting up a Jupyter Notebook environment.
+### 3.2.1 Setting up a Jupyter Notebook environment.
 
-* Writing and documenting code with Markdown cells.
+### 3.2.2 Writing and documenting code with Markdown cells.
 
-* Exporting notebooks as Quarto documents for publication.
-
+### 3.2.3 Exporting notebooks as Quarto documents for publication.
+---
 ## 3.3 RStudio and Quarto
 
-* Setting up an RStudio project.
+### 3.3.1 Setting up an RStudio project.
 
-* Using RMarkdown or Quarto to document code and results.
+### 3.3.2 Using RMarkdown or Quarto to document code and results.
 
-* Integrating RMarkdown or Quarto with GitHub for version control and sharing.
-
+### 3.3.3 Integrating RMarkdown or Quarto with GitHub for version control and sharing.
+---
 ## 3.4 Resources
 
-[JupyterLab Documentation](https://jupyterlab.readthedocs.io/en/stable/)
+1. [JupyterLab Documentation](https://jupyterlab.readthedocs.io/en/stable/)
 
-[RStudio Documentation](https://support.rstudio.com/hc/en-us)
+2. [RStudio Documentation](https://support.rstudio.com/hc/en-us)
 
-[Quarto for Combining Python and R](https://quarto.org/docs/rstudio/)
+3. [Quarto for Combining Python and R](https://quarto.org/docs/rstudio/)
 
 # Section 4: Typical Open Science Workflow Using HydroShare, RStudio/JupyterLab, Quarto, and GitHub
 
