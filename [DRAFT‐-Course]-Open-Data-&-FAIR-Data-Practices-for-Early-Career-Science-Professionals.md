@@ -366,6 +366,17 @@ By following this workflow, you ensure that your research is transparent, reprod
 
 [Open Science Framework (OSF)](https://osf.io/)
 
+> Introduction to OSF [youtube](https://www.youtube.com/watch?v=X07mBq2tnMg)
+
+**Preregistration**
+> Allows you to register a project with a DOI (can make private or embargo for up to 4 years)
+> creates a frozen snapshot of a project concept
+
+**Project Space**
+> Provides avenue for storing data within a project space **Project Space**, is a flexible, editable, sandbox like environment where you can share data and workspace with others at different institutions.
+> Project spaces are compatible with: DataCite, Mendeley, Zotero, Box, DropBox, GoogleDrive, R, GitHub, AWS, ORCiD, google Scholar, Crossref
+> includes WIKI
+
 [Data Carpentry Workshops] (https://datacarpentry.org/)
 
 [Software Carpentry Workshops] (https://software-carpentry.org/)
