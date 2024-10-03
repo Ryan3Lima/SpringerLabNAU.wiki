@@ -381,6 +381,8 @@ By following this workflow, you ensure that your research is transparent, reprod
 
 3. [Software Carpentry Workshops] (https://software-carpentry.org/)
 
+4. [Open Science MOOC](https://opensciencemooc.eu/)
+
 ## 5.2 Community and Support
 
 1. **OpenScapes** - Open Data Initiative [Quarto-Website](https://openscapes.org/)
