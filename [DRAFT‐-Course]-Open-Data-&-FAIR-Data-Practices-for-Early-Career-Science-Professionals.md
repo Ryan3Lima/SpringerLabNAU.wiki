@@ -364,7 +364,7 @@ By following this workflow, you ensure that your research is transparent, reprod
 
 ## 5.1 Open Science Tools & Resources
 
-[Open Science Framework (OSF)](https://osf.io/)
+1. [Open Science Framework (OSF)](https://osf.io/)
 
 > Introduction to OSF [youtube](https://www.youtube.com/watch?v=X07mBq2tnMg)
 
@@ -377,23 +377,27 @@ By following this workflow, you ensure that your research is transparent, reprod
 > Project spaces are compatible with: DataCite, Mendeley, Zotero, Box, DropBox, GoogleDrive, R, GitHub, AWS, ORCiD, google Scholar, Crossref
 > includes WIKI
 
-[Data Carpentry Workshops] (https://datacarpentry.org/)
+2. [Data Carpentry Workshops] (https://datacarpentry.org/)
 
-[Software Carpentry Workshops] (https://software-carpentry.org/)
+3. [Software Carpentry Workshops] (https://software-carpentry.org/)
 
 ## 5.2 Community and Support
 
-* **OpenScapes** - Open Data Initiative [Quarto-Website](https://openscapes.org/)
+1. **OpenScapes** - Open Data Initiative [Quarto-Website](https://openscapes.org/)
 
 > OpenScapes is a community-driven initiative focused on promoting open data science practices, collaboration, and reproducibility within the environmental and Earth science research communities. It provides mentorship, training, and resources to researchers, encouraging the use of open-source tools and workflows to make science more transparent and accessible. OpenScapes aims to create a culture of open science by building communities of practice and offering guidance on using platforms such as R, Python, GitHub, and cloud computing services.
 
-* [The Carpentries Community](https://carpentries.org/)
+2. [The Carpentries Community](https://carpentries.org/)
 
 ## 5.3 Books and Reading
 
-* **_The Turing Way_** - [Quarto-EBook](https://book.the-turing-way.org/index.html)
+1. **_The Turing Way_** - [Quarto-EBook](https://book.the-turing-way.org/index.html)
 
 > The Turing Way is an open science, open collaboration, and community-driven project. We involve and support a diverse community of contributors to make data science accessible, comprehensible and effective for everyone. Our goal is to provide all the information that researchers, data scientists, software engineers, policymakers, and other practitioners in academia, industry, government and the public sector need to ensure that the projects they work on are easy to reproduce and reuse.
+
+2. **_Open Science Training Handbook_** [Ebook](https://open-science-training-handbook.gitbook.io/book/01introduction)
+
+> an open, living handbook on Open Science training.
   
 # 6. Glossary
 
