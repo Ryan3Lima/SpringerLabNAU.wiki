@@ -205,7 +205,9 @@ A logical, reasonably standardized but flexible project structure for doing and 
 
 Cookiecutter Data Science (CCDS) is a tool for setting up a data science project template that incorporates best practices. To learn more about CCDS's philosophy, visit the [project homepage](https://cookiecutter-data-science.drivendata.org/).
 
+13. Project organization by Nikola [html website](http://nikola.me/folder_structure.html)
 
+has downloadable template
 
 # Section 3: Tools for Open Science
 
