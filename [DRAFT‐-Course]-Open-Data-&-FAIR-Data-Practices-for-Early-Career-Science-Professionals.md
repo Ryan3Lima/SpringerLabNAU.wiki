@@ -174,7 +174,7 @@ formatting elements to plaintext text documents. Created by John Gruber in
 
 1. [The Turing Way: Research Project Structure](https://the-turing-way.netlify.app/project-design/project-structure.html)
 
-2. A FAIRy Tale [EBook-PDF](file:///C:/Users/rl587/Downloads/A%20FAIRy%20tale%20book%20digital.pdf)
+2. A FAIRy Tale [EBook-PDF](https://forskningsdata.dk/fairytale/index.html)
 
 > A FAKE STORY IN A TRUSTWORTHY GUIDE
 TO THE FAIR PRINCIPLES FOR RESEARCH DATA.
@@ -194,6 +194,18 @@ TO THE FAIR PRINCIPLES FOR RESEARCH DATA.
 9. Documenting Things [Youtube](https://www.youtube.com/watch?v=OVM5Ok7W1NQ);[SlideShow](https://openscapes.github.io/documenting-things/#/title-slide)
 
 10. How to Name Files [Youtube](https://youtu.be/ES1LTlnpLMk) [Github](https://github.com/jennybc/how-to-name-files#how-to-name-files)
+
+11. Data Science Tutorial - Project Structure [youtube](https://www.youtube.com/watch?v=MaIfDPuSlw8) 
+
+Uses Cookiecutter Data Science
+
+12.  **Cookie Cutter Data Science [github](https://github.com/drivendataorg/cookiecutter-data-science)
+
+A logical, reasonably standardized but flexible project structure for doing and sharing data science work.
+
+Cookiecutter Data Science (CCDS) is a tool for setting up a data science project template that incorporates best practices. To learn more about CCDS's philosophy, visit the [project homepage](https://cookiecutter-data-science.drivendata.org/).
+
+
 
 # Section 3: Tools for Open Science
 
@@ -400,6 +412,14 @@ By following this workflow, you ensure that your research is transparent, reprod
 2. **_Open Science Training Handbook_** [Ebook](https://open-science-training-handbook.gitbook.io/book/01introduction)
 
 > an open, living handbook on Open Science training.
+
+## 5.4 Templates
+
+1. **Cookie Cutter Data Science [github](https://github.com/drivendataorg/cookiecutter-data-science)
+
+A logical, reasonably standardized but flexible project structure for doing and sharing data science work.
+
+Cookiecutter Data Science (CCDS) is a tool for setting up a data science project template that incorporates best practices. To learn more about CCDS's philosophy, visit the [project homepage](https://cookiecutter-data-science.drivendata.org/).
   
 # 6. Glossary
 
